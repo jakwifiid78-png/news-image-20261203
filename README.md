@@ -6,7 +6,7 @@
 
 An entry for the make.fun bounty [Sum up 3 December's world news in one image](https://make.fun/bounty/news-image-20261203).
 
-`main.ts` copies the bundled `entry.png` — a complete newspaper front
+`main.ts` copies the bundled `entry.png` — a full one-page newspaper front
 page, masthead "THE WORLD TODAY", dateline, main headline, story boxes
 and a news ticker — a single 1024×1024 PNG that sums up the world news
 of **Thursday, 3 December 2026**:

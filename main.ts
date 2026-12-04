@@ -1,4 +1,4 @@
-// news-image-20261203 entry (Node 22, standard library only): its image is the entry.png beside this file — a
+// news-image-20261203 entry (Node 22, standard library only): the image it serves is the entry.png beside this file — a
 // one-page newspaper front page, "THE WORLD TODAY", summing up Thursday 3 December 2026 — and the program
 // copies it to /output/entry.png. The gate takes a whole PNG or JPEG of at most 1 MiB and 1024 by 1024
 // pixels, and the judge sees exactly the bytes copied.
